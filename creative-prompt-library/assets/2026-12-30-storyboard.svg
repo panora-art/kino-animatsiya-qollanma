@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="840" viewBox="0 0 1200 840" role="img" aria-labelledby="title">
+<title id="title">The Last Light six-shot original storyboard</title>
+<defs>
+ <linearGradient id="night" x2="1" y2="1"><stop stop-color="#283c58"/><stop offset="1" stop-color="#101e32"/></linearGradient><radialGradient id="lamp"><stop stop-color="#ffcf83" stop-opacity=".8"/><stop offset="1" stop-color="#ffcf83" stop-opacity="0"/></radialGradient>
+ <g id="room"><rect width="360" height="210" fill="url(#night)"/><path d="M0 159 360 159 360 210H0Z" fill="#3e3a3c"/><path d="M0 210 110 159M80 210 160 159M280 210 220 159M360 210 250 159" stroke="#5c5656" opacity=".6"/>
+ <path d="M21 136V51a36 36 0 0 1 72 0v85Z" fill="#6c88a6" stroke="#9eb8c8" stroke-width="2"/><path d="M57 16v120M22 77h70" stroke="#253b55" stroke-width="4"/>
+ <path d="M276 159V37h65v122" fill="#162235" stroke="#53647a" stroke-width="2"/><circle cx="326" cy="101" r="3" fill="#b38c55"/>
+ <path d="M71 143v19m96-19v19M67 139H175v8H67ZM70 116H172v18H70Z" fill="#5a4b42" stroke="#312f34" stroke-width="2"/>
+ <rect x="182" y="132" width="87" height="9" fill="#8d6b4e"/><path d="M190 141v48m70-48v48" stroke="#6b5245" stroke-width="6"/>
+ <circle cx="218" cy="105" r="78" fill="url(#lamp)"/>
+ <path d="M209 88h20l10 24h-41z" fill="#ffcf83"/><path d="M219 111v19m-12 1h23" stroke="#bd9060" stroke-width="3" stroke-linecap="round"/>
+ </g>
+ <g id="mara"><path d="M-11 24l-13 8-4 38 7 9 5-30-1 32 32 0-1-32 7 30 7-8-5-39-13-8Z" fill="#304a65"/><path d="M-15 81l3 46H-3l4-36 4 36h9l3-46" fill="#192534"/><path d="M-14 126h12v6h-16zm17 0h12l4 6H3z" fill="#162030"/><path d="M-8 24H8l4 8-13 6-12-6Z" fill="#d39a4c"/><ellipse cx="0" cy="11" rx="14" ry="18" fill="#d6a588"/><path d="M-14 14Q-18-9 1-10Q17-8 15 15L9 4-7 9-13 22Z" fill="#282528"/></g>
+ <g id="moth"><path d="M0 0q-13-16-23-4 6 14 21 8M0 0q11-17 23-5-6 14-21 9" fill="#d4b387" stroke="#896e56"/><path d="M0-3v12" stroke="#66503e" stroke-width="2"/></g>
+ </defs>
+<rect width="1200" height="840" fill="#101721"/>
+<g font-family="sans-serif">
+<text x="30" y="42" fill="#faf1db" font-size="29" font-weight="bold">THE LAST LIGHT / STORYBOARD</text><text x="30" y="64" fill="#a1b0c1" font-size="13" letter-spacing="2">60 SECONDS · ANIMATED SHORT · ORIGINAL VECTOR PREVIS / NOT GENERATED FILM FRAMES</text>
+<g transform="translate(30 92)">
+<use href="#room"/><use href="#mara" transform="translate(308 96) scale(.62)"/><path d="M330 182h-38" stroke="#f4d9a0" stroke-width="2" stroke-dasharray="5 4"/>
+<text y="237" fill="#f3d3a2" font-size="15" font-weight="bold">01 / 00–08s — ESTABLISH</text><text y="257" fill="#c3c9d2" font-size="12">Locked wide · entry from right · lamp flicker cue</text></g>
+<g transform="translate(420 92)">
+<rect width="360" height="210" fill="#35455b"/><rect x="0" y="154" width="360" height="56" fill="#836348"/><circle cx="127" cy="83" r="117" fill="url(#lamp)"/><path d="M111 63h35l16 42H95Z" fill="#f7c981"/><path d="M128 105v44m-26 4h52" stroke="#ad885a" stroke-width="5"/><use href="#mara" transform="translate(263 47) scale(1.4)"/><path d="M207 142q-20-16-40 0v38h62v-38Z" fill="#c4b6a2"/><path d="M180 142q0-35 22-30 17 0 17 30" fill="none" stroke="#d4c6ad" stroke-width="5"/>
+<text y="237" fill="#f3d3a2" font-size="15" font-weight="bold">02 / 08–17s — NOTICE</text><text y="257" fill="#c3c9d2" font-size="12">Medium · bag contacts table · gaze to lamp</text></g>
+<g transform="translate(810 92)">
+<rect width="360" height="210" fill="#655b54"/><circle cx="95" cy="95" r="170" fill="url(#lamp)"/><path d="M94 39h44l27 76H67Z" fill="#ffe1a3"/><path d="M115 117v58m-34 2h67" stroke="#9a7554" stroke-width="7"/><use href="#moth" transform="translate(177 78) scale(.55)"/><use href="#moth" transform="translate(271 102) scale(2.6)" opacity=".35"/><path d="M151 116Q200 70 223 62" stroke="#d6ad6d" stroke-dasharray="4 6" fill="none"/>
+<text y="237" fill="#f3d3a2" font-size="15" font-weight="bold">03 / 17–26s — DISCOVER</text><text y="257" fill="#c3c9d2" font-size="12">Macro · moth travels · shadow explains flicker</text></g>
+<g transform="translate(30 440)">
+<rect width="360" height="210" fill="#29384b"/><circle cx="90" cy="112" r="150" fill="url(#lamp)"/><path d="M210 150q-44 5-66 60h122z" fill="#304a65"/><ellipse cx="210" cy="81" rx="48" ry="61" fill="#d6a588"/><path d="M165 80Q142 15 204 12Q266 14 256 90L236 47 196 64 174 98Z" fill="#2a2527"/><path d="M178 79q12-8 22-3m16 0q12-8 21 1" stroke="#68473d" stroke-width="3" fill="none"/><ellipse cx="193" cy="88" rx="5" ry="7" fill="#30303a"/><ellipse cx="227" cy="88" rx="5" ry="7" fill="#30303a"/><path d="M208 90l-3 15 8 1m-15 18q12-4 21 0" fill="none" stroke="#95655a" stroke-width="2"/><path d="M182 142l28 24 30-25" stroke="#d39a4c" stroke-width="12" fill="none"/>
+<text y="237" fill="#f3d3a2" font-size="15" font-weight="bold">04 / 26–36s — CHOICE</text><text y="257" fill="#c3c9d2" font-size="12">Close · she stops · expression shifts slightly</text></g>
+<g transform="translate(420 440)">
+<use href="#room"/><circle cx="201" cy="101" r="64" fill="url(#lamp)"/><path d="M120 210l8-53 40-27 22 14 14 66Z" fill="#304a65"/><ellipse cx="147" cy="120" rx="25" ry="30" fill="#2a2527"/><path d="M170 149l26-10 27-12" stroke="#d6a588" stroke-width="12" stroke-linecap="round"/><path d="M199 128Q208 142 224 139" stroke="#f7d5a0" fill="none" stroke-width="2" stroke-dasharray="3 4"/><use href="#moth" transform="translate(96 75) scale(.45)"/><path d="M199 91Q147 66 104 73" fill="none" stroke="#f3d3a2" stroke-dasharray="6 5"/>
+<text y="237" fill="#f3d3a2" font-size="15" font-weight="bold">05 / 36–50s — ACTION</text><text y="257" fill="#c3c9d2" font-size="12">Over shoulder · rotate lamp · moth exits left</text></g>
+<g transform="translate(810 440)">
+<use href="#room"/><path d="M21 136V51a36 36 0 0 1 72 0v85Z" fill="#7893b0" opacity=".65"/><use href="#moth" transform="translate(46 46) scale(.32)"/><use href="#mara" transform="translate(247 101) scale(.55)"/><path d="M73 60Q51 53 38 30" fill="none" stroke="#f3d3a2" stroke-dasharray="5 6"/>
+<text y="237" fill="#f3d3a2" font-size="15" font-weight="bold">06 / 50–60s — RESOLUTION</text><text y="257" fill="#c3c9d2" font-size="12">Opening wide repeated · steady light · hold</text></g>
+<path d="M30 756H1170" stroke="#46546b"/><text x="30" y="789" fill="#d3c3a8" font-size="14">CONTINUITY: window left · doorway right · amber lamp · indigo workwear · consistent geography</text>
+</g></svg>
