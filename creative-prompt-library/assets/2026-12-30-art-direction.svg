@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title">
+<title id="title">Original product advertising and editorial composition reference board</title>
+<defs>
+ <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff8e9"/><stop offset="1" stop-color="#bbae98"/></linearGradient>
+ <linearGradient id="ceramic" x1="0" x2="1"><stop stop-color="#bcb3a1"/><stop offset=".26" stop-color="#f8f2e6"/><stop offset=".64" stop-color="#e9e2d5"/><stop offset="1" stop-color="#91877a"/></linearGradient>
+ <linearGradient id="metal" x1="0" x2="1"><stop stop-color="#766f66"/><stop offset=".3" stop-color="#e7e3dd"/><stop offset=".72" stop-color="#bcb6ac"/><stop offset="1" stop-color="#7d796f"/></linearGradient>
+ <pattern id="weave" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#a39d8f"/><path d="M0 1H7M0 5H7M1 0V7M5 0V7" stroke="#6f6a63" stroke-width=".9" opacity=".55"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="13"/></filter>
+ <clipPath id="hero"><rect x="36" y="97" width="608" height="598" rx="6"/></clipPath>
+</defs>
+<rect width="1200" height="760" fill="#151b21"/>
+<text x="36" y="48" fill="#f2eee5" font-family="sans-serif" font-size="25" font-weight="bold">ART DIRECTION / 01</text>
+<text x="36" y="73" fill="#9ba4ae" font-family="sans-serif" font-size="13" letter-spacing="2">ORIGINAL VECTOR REFERENCE · NOT A PHOTOGRAPH</text>
+<g clip-path="url(#hero)">
+ <rect x="36" y="97" width="608" height="598" fill="url(#wall)"/>
+ <path d="M36 492L644 424V695H36Z" fill="#9c8c74" opacity=".22"/>
+ <rect x="274" y="540" width="369" height="155" fill="#c7b69e"/>
+ <path d="M274 540L368 493H643V540Z" fill="#eee2cc"/>
+ <ellipse cx="482" cy="534" rx="132" ry="22" fill="#3d3128" opacity=".27" filter="url(#blur)"/>
+ <rect x="370" y="287" width="202" height="242" rx="35" fill="url(#ceramic)"/>
+ <ellipse cx="471" cy="302" rx="101" ry="22" fill="url(#metal)"/>
+ <ellipse cx="471" cy="302" rx="77" ry="15" fill="#bfb9ad"/>
+ <path d="M435 302h20m32 0h20" stroke="#69645e" stroke-width="2" stroke-linecap="round"/>
+ <rect x="371" y="355" width="200" height="125" fill="url(#weave)"/>
+ <path d="M371 355H571M371 480H571" stroke="#5d5953" opacity=".45"/>
+ <ellipse cx="471" cy="521" rx="88" ry="11" fill="#a7a08f" opacity=".45"/>
+ <path d="M394 327V352M394 483V508" stroke="#fff" stroke-width="3" opacity=".6" stroke-linecap="round"/>
+ <text x="72" y="163" font-size="13" font-family="sans-serif" fill="#594c40" letter-spacing="2">COPY SAFE ZONE</text>
+ <path d="M72 178H296V307H72Z" stroke="#766b5a" fill="none" stroke-dasharray="5 5" opacity=".5"/>
+ <text x="72" y="211" font-size="35" font-family="sans-serif" font-weight="bold" fill="#2d2b27">Material.</text>
+ <text x="72" y="248" font-size="35" font-family="sans-serif" font-weight="bold" fill="#2d2b27">Form.</text>
+ <text x="72" y="284" font-size="12" font-family="sans-serif" fill="#5e5648">Illustrative copy only</text>
+</g>
+<g font-family="sans-serif">
+ <text x="679" y="114" font-weight="bold" font-size="15" fill="#c6d1db">COMPOSITION VARIANTS</text>
+ <g transform="translate(679 136)">
+  <rect width="225" height="245" rx="5" fill="#e8e2d5"/><path d="M22 28h181M22 216h181" stroke="#544f46" opacity=".5" stroke-dasharray="3 5"/>
+  <text x="14" y="89" font-size="43" font-weight="bold" fill="#242726">SOUND</text><rect x="105" y="86" width="78" height="100" fill="#99988d"/><path d="M115 176l27-63 26 63" fill="#e7dfc9"/><path d="M105 86l37 27 41-27" fill="#393d3a"/><text x="16" y="205" font-size="10" fill="#242726">EXPRESSIVE TYPE</text><rect x="15" y="100" width="78" height="4" fill="#e43d30"/>
+ </g>
+ <g transform="translate(921 136)">
+  <rect width="243" height="245" rx="5" fill="#f3ebdd"/><rect x="35" y="30" width="95" height="140" rx="13" fill="#222e4e"/><circle cx="148" cy="112" r="65" fill="#f36b35" opacity=".93"/><path d="M35 30h95v140H35Z" stroke="#4c5b75" fill="none" stroke-dasharray="2 3"/><text x="17" y="214" font-size="11" fill="#222e4e">TACTILE TWO-INK STUDY</text>
+ </g>
+ <text x="679" y="414" font-weight="bold" font-size="15" fill="#c6d1db">MATERIAL AND PALETTE</text>
+ <rect x="679" y="434" width="154" height="90" rx="5" fill="url(#ceramic)"/><rect x="845" y="434" width="154" height="90" rx="5" fill="url(#weave)"/><rect x="1011" y="434" width="153" height="90" rx="5" fill="url(#metal)"/>
+ <text x="679" y="547" font-size="13" fill="#e2e3e1">Ceramic</text><text x="845" y="547" font-size="13" fill="#e2e3e1">Acoustic weave</text><text x="1011" y="547" font-size="13" fill="#e2e3e1">Brushed metal</text>
+ <rect x="679" y="575" width="112" height="62" fill="#f3ebdd"/><rect x="791" y="575" width="112" height="62" fill="#c7b69e"/><rect x="903" y="575" width="112" height="62" fill="#91877a"/><rect x="1015" y="575" width="149" height="62" fill="#242726"/>
+ <text x="679" y="663" font-size="12" fill="#aebac3">Keep typography and product artwork editable as separate layers.</text>
+</g>
+<text x="36" y="734" fill="#a8b6c1" font-family="sans-serif" font-size="12">ILLUSTRATIVE LAYOUT · SOURCE PRODUCT GEOMETRY MUST BE LOCKED FOR REAL CAMPAIGNS</text></svg>
