@@ -1,5 +1,11 @@
 # Film & Animation Guide
 
+## Local 3D Reconstruction Toolkit
+
+**[Orami Multiview 3D →](orami-multiview-3d/README.md)** — tested local CPU TripoSR reconstruction, calibrated 8-view visual hull, Blender add-on and an original synthetic reference test. No private input imagery is published.
+
+![Synthetic multiview silhouette reference](orami-multiview-3d/demo/synthetic-turnaround.svg)
+
 ## Creative Prompt Library — Daily Visual Production Briefs
 
 **[OPEN THE COMPLETE PROMPT LIBRARY →](creative-prompt-library/README.md)**
