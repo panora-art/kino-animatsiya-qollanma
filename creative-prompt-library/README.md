@@ -6,6 +6,7 @@ A daily English-language research and creative production library for profession
 
 | Date | Collection | Visual examples | Status |
 | --- | --- | --- | --- |
+| 2026-12-31 | [Edition 02 — Optical form, material storytelling and locked frames](2026-12-31.md) | [Optical poster](assets/2026-12-31-optical-poster.svg) · [Locked storyboard](assets/2026-12-31-locked-storyboard.svg) · [Short film storyboard](assets/2026-12-31-short-film.svg) | 3 image/design + 4 video briefs; 6-shot screenplay; 3 original SVGs; prompts not model-tested |
 | 2026-12-30 | [Edition 01 — Art direction, product, editorial, cinema and animation](2026-12-30.md) | [Art direction drawing](assets/2026-12-30-art-direction.svg) · [Character sheet](assets/2026-12-30-character.svg) · [Storyboard](assets/2026-12-30-storyboard.svg) | 6 image/design + 4 video briefs; original SVG references; prompts not model-tested |
 
 ## Working method
