@@ -1,0 +1,10 @@
+{
+  "views": 8,
+  "resolution": 104,
+  "votes_required": 8,
+  "vertices": 19402,
+  "faces": 38800,
+  "watertight": true,
+  "method": "8-view silhouette intersection, marching cubes",
+  "input": "procedural analytic bust; no personal input"
+}
