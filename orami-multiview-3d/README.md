@@ -5,6 +5,7 @@ A geometry-first, image-to-mesh workflow for ChatGPT Work / Codex and Blender. T
 ## What is actually tested
 
 - Official MIT-licensed **TripoSR** was run locally with CPU PyTorch, not on the Tripo website. A prepared bust reference produced a watertight 256-grid GLB: **69,111 vertices / 138,214 triangles**; inference took 23.9 s and surface extraction 43.4 s on the tested cloud CPU. A separate bare-head study at 160-grid produced 17,231 vertices / 34,452 faces; that mesh was not fully watertight. These are measured runs, not speed guarantees.
+- A second local 320-grid neural reconstruction produced 109,989 vertices / 219,954 triangles and a watertight mesh. The output was upright-normalized, and a self-contained GLB-derived HTML passed an Android-sized Chromium WebGL2 test without external network requests. This does not establish exact facial identity.
 - Eight-view calibrated visual-hull reconstruction was tested at a 192-grid: **113,200 vertices / 226,396 triangles**, watertight, with seven of eight silhouette votes. Visual hulls recover exterior volume, not fine facial concavities.
 - A synthetic analytic bust test (not a user's likeness) at 104-grid and strict eight-view intersection produced **19,402 vertices / 38,800 triangles**, watertight. See [synthetic-turnaround.svg](demo/synthetic-turnaround.svg) and [result.json](demo/result.json).
 - Blender 4.3.2 add-on registered successfully, created eight orthographic cameras, inspected mesh topology, and restored separated objects.
@@ -46,6 +47,8 @@ python triposr_cpu.py prepared.png --repo-dir vendor/TripoSR --weights-dir weigh
 python multiview_hull.py --views front.png right.png back.png left.png --angles 0 90 180 270 --resolution 144 --output silhouette.glb
 python synthetic_demo.py
 ```
+
+An optional `normalize_mesh.py` tool performs a checked axis permutation, physical scale normalization and volume-preserving Taubin smoothing. It was tested on the synthetic bust and retained the watertight topology.
 
 For multi-view hulls, use transparent PNGs or inspect the inferred foreground masks. Calibrate optical centres, camera yaw, object scale, and crop before carving. A watertight hull may still have inaccurate concavity; refine and compare. TripoSR outputs a triplane-derived mesh in its own coordinates; the test model was upright after permuting axes from raw (X-depth, Y-lateral, Z-up) to glTF (Y, Z, X). Always inspect orientation, do not hard-code for other models.
 
