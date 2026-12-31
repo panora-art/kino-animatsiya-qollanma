@@ -4,25 +4,19 @@
 
 **[OPEN THE COMPLETE PROMPT LIBRARY →](creative-prompt-library/README.md)**
 
-**[30 December 2026 — Full image, poster, cinematic video, animation, advertising and VFX prompts →](creative-prompt-library/2026-12-30.md)**
+**[31 December 2026 — Optical form, material storytelling and locked frames →](creative-prompt-library/2026-12-31.md)**
 
-### Visual references
+### Featured reference: locked storyboard
 
-![Original product layout and art direction study](creative-prompt-library/assets/2026-12-30-art-direction.svg)
+![Original six-second locked-frame storyboard](creative-prompt-library/assets/2026-12-31-locked-storyboard.svg)
 
-### Character design and animated film
+### Example: exact-source motion prompt
 
-![Original animation character reference sheet](creative-prompt-library/assets/2026-12-30-character.svg)
+> Fixed tripod shot of the approved museum scene. Hold the initial composition for two seconds. A single small paper ticket slides from frame-left along the counter, decelerates and settles entirely to the left of the placard by four seconds. Hold the final arrangement for two seconds. Wall, counter, placard and printed artwork remain stationary. Only the ticket and its attached contact shadow move. No crop, camera travel or relighting.
 
-![60-second animated film storyboard](creative-prompt-library/assets/2026-12-30-storyboard.svg)
+For pixel-exact approved artwork, use original layers and verify protected regions with an edit-only workflow. A generative interpretation is not proof of source fidelity.
 
-### Example: cinematic video prompt
-
-> A continuous premium product film begins with the exact ceramic speaker in the approved input still. A slow camera push reveals its woven acoustic band, then a measured lateral move reveals the curved ceramic glaze. The product remains grounded and stationary. End by holding the complete product silhouette for separately composited campaign copy. Preserve its body geometry, controls, texture boundaries, scale and color; use physically plausible reflections and consistent contact shadows. No invented lettering or decorative effects.
-
-The complete edition contains six image/design briefs, four moving-image briefs, the original 60-second animated-film screenplay, six timed shots, character and environment reference prompts, and seven linked research sources. Visual references above are original vector previsualization drawings, not generated photographs or finished film frames.
-
-[Read every full prompt, scenario and reference brief](creative-prompt-library/2026-12-30.md).
+Edition 02 includes three image/design briefs, four moving-image briefs, a six-shot original screenplay, three original vector reference studies and ten linked technical sources. [Optical poster](creative-prompt-library/assets/2026-12-31-optical-poster.svg) · [Short film storyboard](creative-prompt-library/assets/2026-12-31-short-film.svg) · [Previous edition](creative-prompt-library/2026-12-30.md). Briefs are not model-tested.
 
 ---
 
