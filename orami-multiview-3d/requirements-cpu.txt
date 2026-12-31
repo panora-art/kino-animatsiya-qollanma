@@ -1,0 +1,10 @@
+omegaconf==2.3.0
+einops==0.7.0
+transformers==4.46.3
+huggingface_hub==0.26.5
+trimesh==4.5.3
+numpy
+Pillow
+scipy
+imageio
+scikit-image
