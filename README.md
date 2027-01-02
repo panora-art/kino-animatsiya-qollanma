@@ -10,19 +10,19 @@
 
 **[OPEN THE COMPLETE PROMPT LIBRARY →](creative-prompt-library/README.md)**
 
-**[1 January 2027 — Material evidence, deliberate type and spatial continuity →](creative-prompt-library/2027-01-01.md)**
+**[2 January 2027 — Memory as material, graphic precision and time-tested continuity →](creative-prompt-library/2027-01-02.md)**
 
-### Featured reference: The Returned Bell
+### Featured reference: The Blue Line
 
-![Original six-shot cinematic storyboard](creative-prompt-library/assets/2027-01-01-station-storyboard.svg)
+![Original six-shot cinematic storyboard](creative-prompt-library/assets/2027-01-02-blue-line-storyboard.svg)
 
-### Example: exact prop continuity in a cinematic shot
+### Example: preserve exact artwork through motion
 
-> A restrained medium two-shot at the approved quiet station service counter. The caretaker remains on screen-right in the exact slate-green jacket and canvas apron; the passenger stands screen-left with the mustard shoulder bag. The single brass bell remains right of center. The passenger nods, the caretaker reciprocates and presses the plunger once. The passenger turns calmly toward the left exit. Static 50mm perspective, soft cool daylight, natural expressions, unchanged hands and counter geometry; no extra people or generated text.
+> Use the approved close-up as the starting frame, with the same wall block, stone joint, old waterline and blank area. Camera is locked, 85 mm equivalent, same overcast daylight. Mara's gloved right hand enters from the lower left holding one small flat brush. She positions its tip exactly at the designated joint along the original horizontal stain edge. She draws a single short horizontal blue tick from left to right, then lifts away without smearing. The tick remains the same length, width, position and color in the final second. The pale stone, original waterline and surface lighting remain stable throughout.
 
-Use an actual locked prop sheet, source camera axis, and shot-by-shot continuity review. Do not treat generated footage as evidence of geometry fidelity.
+Review the first, midpoint and final frames; composite the approved mark from separate artwork instead of regenerating it. Do not mistake matching first frames for a verified sequence.
 
-Edition 03 includes three image/design briefs, three moving-image briefs, a six-shot original screenplay, three original SVG reference studies and six linked research sources. [Fold poster](creative-prompt-library/assets/2027-01-01-fold-poster.svg) · [Material study](creative-prompt-library/assets/2027-01-01-material-layers.svg) · [Previous edition](creative-prompt-library/2026-12-31.md). Briefs are not model-tested.
+Edition 04 includes three image/design briefs, three moving-image briefs, a 24-second original six-shot screenplay, three original SVG reference studies and six linked research sources. [Editorial poster grid](creative-prompt-library/assets/2027-01-02-archive-grid.svg) · [Planar label tracking](creative-prompt-library/assets/2027-01-02-label-track.svg) · [Previous edition](creative-prompt-library/2027-01-01.md). Briefs are not model-tested.
 
 ---
 
